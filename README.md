@@ -1,5 +1,7 @@
 # Semantic ML Routing for Green Cloud Computing
 
+**Read online:** [adam-bouafia.github.io/Towards-Greener-Clouds-Evaluating-Hybrid-Log-Managament](https://adam-bouafia.github.io/Towards-Greener-Clouds-Evaluating-Hybrid-Log-Managament/)
+
 **Hybrid Log Management System with Intelligent Semantic Routing**
 
 This system uses **machine learning with semantic understanding** to intelligently route logs to hot (ClickHouse) or cold (MinIO) storage, optimizing for both **performance** and **energy efficiency**.
